@@ -20,6 +20,7 @@ provider — this app has no backend and no server-side storage at all.
 - Before/after comparison slider on every result
 - Batch mode: select any number of filters and generate them all in one run
 - Unlimited generations — the app imposes no limits of any kind
+- Custom prompts: describe any look in your own words (requires a configured AI provider)
 - Result history and one-click download
 
 ## Run it
@@ -35,7 +36,7 @@ Or deploy the folder to GitHub Pages, Netlify, Cloudflare Pages, etc.
 
 ## Usage policy
 
-- **18+ only.** The app shows an age gate on first visit.
+- **Consent first.** The app shows a consent gate on first visit and is intended for adults (18+).
 - Upload only photos of yourself or of people who have given you permission.
 - Transformations are appearance/style changes only. Do not use this app to create
   sexual or intimate imagery of real people.
