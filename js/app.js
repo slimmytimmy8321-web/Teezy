@@ -75,6 +75,27 @@
 
   search.addEventListener("input", renderGrid);
 
+  $("custom-run").addEventListener("click", runCustom);
+  $("custom-prompt").addEventListener("keydown", e => { if (e.key === "Enter") runCustom(); });
+
+  async function runCustom() {
+    const prompt = $("custom-prompt").value.trim();
+    if (!prompt) return toast("Describe the look you want first", true);
+    if (state.busy || !state.image) return;
+    if ((state.settings.provider || "demo") === "demo") {
+      return toast("Custom descriptions need an AI provider — add one in ⚙️ Settings. Built-in filters only run the presets.", true);
+    }
+    const filter = {
+      id: "custom",
+      name: prompt.length > 42 ? prompt.slice(0, 42) + "…" : prompt,
+      cat: "Custom",
+      emoji: "✍️",
+      prompt,
+      strength: 0.55
+    };
+    await runFilter(filter, $("custom-run"));
+  }
+
   function renderGrid() {
     const q = search.value.trim().toLowerCase();
     grid.innerHTML = "";

@@ -13,9 +13,9 @@
     <div class="overlay-card">
       <h1>📸 Selfie Studio</h1>
       <p class="muted">Free &amp; unlimited AI photo filters. No paywall, no credits, no subscription. Ever.</p>
-      <p>This app is for adults only. By entering you confirm you are <strong>18 years or older</strong>, you will only upload photos of <strong>yourself or of people who have given you permission</strong>, and you will not use the app to create sexual content of real people.</p>
+      <p>By entering you agree to use this app respectfully: only upload photos of <strong>yourself or of people who have given you permission</strong>, and use it for style and portrait edits only — never to demean, deceive, or sexualize anyone. Intended for adults (18+).</p>
       <div class="btn-row">
-        <button id="age-yes" class="btn btn-primary">I'm 18 or older — Enter</button>
+        <button id="age-yes" class="btn btn-primary">I agree — Enter</button>
         <button id="age-no" class="btn btn-ghost">I'm under 18</button>
       </div>
     </div>
@@ -65,6 +65,10 @@
           <input id="filter-search" type="search" placeholder="Search filters…" />
           <button id="batch-toggle" class="btn btn-ghost btn-small">🔀 Batch mode</button>
         </div>
+      </div>
+      <div class="custom-row">
+        <input id="custom-prompt" type="text" placeholder="✍️ Or describe your own look — e.g. pixie cut with lavender hair, sunset light" />
+        <button id="custom-run" class="btn btn-primary btn-small">Generate</button>
       </div>
       <div id="batch-bar" class="batch-bar hidden">
         <span id="batch-count" class="muted small">0 selected</span>
